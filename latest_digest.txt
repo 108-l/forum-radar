@@ -1,64 +1,164 @@
 =================================================================
-📡 【全域六维极客情报 快报】(2026-12-17 23:55:23)
-📊 本批次共捕获 28 篇新帖 (NodeSeek: 20篇, V2EX: 2篇, Lobste.rs: 6篇)
+📡 【全域六维极客情报 快报】(2026-12-18 04:52:11)
+📊 本批次共捕获 78 篇新帖 (NodeSeek: 20篇, V2EX: 45篇, Lobste.rs: 2篇, GitHub: 11篇)
 -----------------------------------------------------------------
-🧠 【核心动向速览】：🦞 全球邀请制底层系统架构与极客讨论；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
+🧠 【核心动向速览】：🦞 全球邀请制底层系统架构与极客讨论；🐙 今日全球最火 GitHub 暴涨开源黑科技；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
 -----------------------------------------------------------------
 📋 【最新抓取清单】：
-01. [NodeSeek] gemini pro版本是不是额度还没有chatgpt plus多
-    🔗 https://www.nodeseek.com/post-1137701-1
-02. [NodeSeek] 今年圣诞节的VPS活动是不是有点冷清？
-    🔗 https://www.nodeseek.com/post-1137700-1
-03. [NodeSeek] 有额度不用比亏了钱还难受
-    🔗 https://www.nodeseek.com/post-1137699-1
-04. [NodeSeek] 提个发图片建议
-    🔗 https://www.nodeseek.com/post-1137698-1
-05. [NodeSeek] [NQ]pnull SJC.NTT.M 测试留档
-    🔗 https://www.nodeseek.com/post-1137697-1
-06. [NodeSeek] [车找人]Google AI Ultra 20X｜美区家庭组长期车，2 等 1
-    🔗 https://www.nodeseek.com/post-1137696-1
-07. [NodeSeek] muse官方很聪明，限制每周视频上限，周限额和邀请额度分开，让你这辈子都用不完310亿
-    🔗 https://www.nodeseek.com/post-1137695-1
-08. [NodeSeek] 收佳人云 包年 洛杉矶 中杯 大杯 带价来
-    🔗 https://www.nodeseek.com/post-1137694-1
-09. [NodeSeek] 【收】七折收vmiss余额 100-120cad
-    🔗 https://www.nodeseek.com/post-1137693-1
-10. [NodeSeek] 【出】总价 ¥180.00 · 溢价 ¥77.03 · Datawave · SG Standard BF-A · 1C · 0.5G · 10G · 2000M · 1T
-    🔗 https://www.nodeseek.com/post-1137692-1
-11. [NodeSeek] 收）DMIT PRO WEE
-    🔗 https://www.nodeseek.com/post-1137691-1
-12. [NodeSeek] 溢价50收raksmart 3.99 CN2 + 1.81 ISP 已组内网号
-    🔗 https://www.nodeseek.com/post-1137690-1
-13. [NodeSeek] po0蹬的真爽
-    🔗 https://www.nodeseek.com/post-1137689-1
-14. [NodeSeek] 求推荐几个接码平台
-    🔗 https://www.nodeseek.com/post-1137688-1
-15. [NodeSeek] 收 datawave tw 月付 12 带价来
-    🔗 https://www.nodeseek.com/post-1137687-1
-16. [NodeSeek] 有人猜猜大妈的新模式是什么意思吗？
-    🔗 https://www.nodeseek.com/post-1137686-1
-17. [NodeSeek] bero 今日活动windows sever新购续费折扣30%
-    🔗 https://www.nodeseek.com/post-1137685-1
-18. [NodeSeek] webnx我已经被整神了....
-    🔗 https://www.nodeseek.com/post-1137684-1
-19. [NodeSeek] 从注册到永久封禁PayPal仅存活12分钟
-    🔗 https://www.nodeseek.com/post-1137683-1
-20. [NodeSeek] 【溢价收】 rfc jp co 4.19，有的老板 请联系我
-    🔗 https://www.nodeseek.com/post-1137682-1
-21. [V2EX] AI 发展至今 图片水印还有意义吗
-    🔗 https://www.v2ex.com/t/1265583
-22. [V2EX] Anna's Archive 倒闭了！
-    🔗 https://www.v2ex.com/t/1265582
-23. [Lobste.rs] Go, 256-bit ECC, and Post-Quantum Cryptography
-    🔗 https://go.dev/blog/go-256ecc-pqc
-24. [Lobste.rs] 5 years and 100Gb of offline web browsing
-    🔗 https://ploum.net/2026-12-17-5years-offpunk.html
-25. [Lobste.rs] macOS securityd hands the System keychain master key to any process
-    🔗 https://seriot.ch/security/macos_securityd_system.html
-26. [Lobste.rs] Renovate celebrates its 10th anniversary
-    🔗 https://www.mend.io/blog/mend-renovate-10th-anniversary/
-27. [Lobste.rs] Advent of Kludge
-    🔗 https://aoeu.us/advent-of-kludge/
-28. [Lobste.rs] Rendering mermaid diagrams with Lustre
-    🔗 https://blog.kacaii.dev/3n46vsd6u3k2t
+01. [NodeSeek] yuusei这张ex卡是谁挂市场的，300rmb出不出
+    🔗 https://www.nodeseek.com/post-1138309-1
+02. [NodeSeek] 【同价对比美西落地机】DMIT LAX.T1.WEE对比FlawlessNode LAX Basic特殊款
+    🔗 https://www.nodeseek.com/post-1138308-1
+03. [NodeSeek] grok 4.8 要来了
+    🔗 https://www.nodeseek.com/post-1138307-1
+04. [NodeSeek] 加州开始要年龄验证了？美西节点开始弹窗提示了
+    🔗 https://www.nodeseek.com/post-1138306-1
+05. [NodeSeek] 出32刀/年16核 32G 240GSSD HostDZire 咖喱鸡 AMD亚太机性能强 流量特别多 总价1068出 流量96T
+    🔗 https://www.nodeseek.com/post-1138305-1
+06. [NodeSeek] (NodeQuality)V.PS 日本
+    🔗 https://www.nodeseek.com/post-1138304-1
+07. [NodeSeek] PING 正常，tcp端口超时
+    🔗 https://www.nodeseek.com/post-1138303-1
+08. [NodeSeek] 【50收】v6vps 0.6月付款或年付
+    🔗 https://www.nodeseek.com/post-1138302-1
+09. [NodeSeek] 刚刚开源的一个智能体项目 Poki ，能语音控制刷IG和🍠
+    🔗 https://www.nodeseek.com/post-1138301-1
+10. [NodeSeek] [NQ] ISVORO HKCN21 15/月,450G
+    🔗 https://www.nodeseek.com/post-1138300-1
+11. [NodeSeek] [50收，可议价]Evoxt 马来西亚MY优化线路5.69 打折款 500G或无折扣500G
+    🔗 https://www.nodeseek.com/post-1138299-1
+12. [NodeSeek] 又办了一张卡 突然想撬龟了
+    🔗 https://www.nodeseek.com/post-1138298-1
+13. [NodeSeek] Claude Pro 下个月续费，大家都是怎么续的？
+    🔗 https://www.nodeseek.com/post-1138297-1
+14. [NodeSeek] google真的太善了
+    🔗 https://www.nodeseek.com/post-1138296-1
+15. [NodeSeek] 115网盘老号回馈季：自己挑号囤一个，等后面活动再开会员
+    🔗 https://www.nodeseek.com/post-1138295-1
+16. [NodeSeek] 求个馒头（m-team)的邀请码
+    🔗 https://www.nodeseek.com/post-1138294-1
+17. [NodeSeek] dmit 换ip选哪个？
+    🔗 https://www.nodeseek.com/post-1138293-1
+18. [NodeSeek] 有没有大佬能教我一下，vmiss怎么push呀，官网没找到push的地方呀
+    🔗 https://www.nodeseek.com/post-1138292-1
+19. [NodeSeek] tyyun hk七折码是什么？
+    🔗 https://www.nodeseek.com/post-1138291-1
+20. [NodeSeek] 有没有不泄露隐私又好用的手机端输入法？
+    🔗 https://www.nodeseek.com/post-1138290-1
+21. [V2EX] 做了个 2027 运势推演，给大家试用一下 [送 2027 积分]
+    🔗 https://www.v2ex.com/t/1265678
+22. [V2EX] 需求分析，国内现在推荐哪个模型，不吵架
+    🔗 https://www.v2ex.com/t/1265677
+23. [V2EX] 自己做了个音乐盒子 Melofly，网页、Windows、安卓都能用，邀请制小范围体验，来求吐槽
+    🔗 https://www.v2ex.com/t/1265676
+24. [V2EX] [成都求职] 5 年前端开发｜React / Vue / 跨端｜随时到岗
+    🔗 https://www.v2ex.com/t/1265675
+25. [V2EX] 通过苹果那个限制转区的新闻才知道，原来这么多人一个 ID 来回切地区啊，不应该是一个地区一个账号吗
+    🔗 https://www.v2ex.com/t/1265674
+26. [V2EX] Chatgpt 的 chat 和 codex 合并后怎么定时任务也耗额度？
+    🔗 https://www.v2ex.com/t/1265673
+27. [V2EX] 6.3astra 接到 claude code 里会话上下文压缩时间很长
+    🔗 https://www.v2ex.com/t/1265671
+28. [V2EX] 创业运营 AI 自动化工作室一个多月以来的一些总结
+    🔗 https://www.v2ex.com/t/1265670
+29. [V2EX] 还有人在用 oracle 韩国吗, 电信速度怎么样啊
+    🔗 https://www.v2ex.com/t/1265669
+30. [V2EX] 兔子 AI
+    🔗 https://www.v2ex.com/t/1265668
+31. [V2EX] 让 AI 写回测，少一行 shift(1)，BTC 1 小时线一年 -19.8% 被算成 +31.5%
+    🔗 https://www.v2ex.com/t/1265667
+32. [V2EX] 终于不用网盘们斗智斗勇了！
+    🔗 https://www.v2ex.com/t/1265666
+33. [V2EX] 失业了，整个部门解散，前天还在讨论需求，昨天上午部门解散，刚签的 100 万的合同也不做了
+    🔗 https://www.v2ex.com/t/1265664
+34. [V2EX] 源头放货 福利继续 满血纯净 圣诞秒杀
+    🔗 https://www.v2ex.com/t/1265663
+35. [V2EX] 自己注册的 Google 账号 订阅了 Google AI 发现 Antigravity 需要验证用不了
+    🔗 https://www.v2ex.com/t/1265662
+36. [V2EX] 少量云厂商 DeepSeek 官方资源 3 折 资源到货，官方链接+官方 KEY，不是中转
+    🔗 https://www.v2ex.com/t/1265661
+37. [V2EX] 广州电信限速
+    🔗 https://www.v2ex.com/t/1265660
+38. [V2EX] [上海] YASO（A 轮外企）招产品工程师 Product Engineer（AI Agent / 全栈）30-40K·13 薪
+    🔗 https://www.v2ex.com/t/1265658
+39. [V2EX] 用完 ai 之后，古法好像还是挺重要的
+    🔗 https://www.v2ex.com/t/1265657
+40. [V2EX] 实现了电报以及 X 上收集的小姐姐自动搬到 NAS 上
+    🔗 https://www.v2ex.com/t/1265656
+41. [V2EX] 买苹果手机，苹果官网 or 京东 or 拼多多，你会怎么选
+    🔗 https://www.v2ex.com/t/1265655
+42. [V2EX] ds 模型推理还得用 vllm
+    🔗 https://www.v2ex.com/t/1265654
+43. [V2EX] 我发现 AI 的一个问题是：无法分清楚主次详略
+    🔗 https://www.v2ex.com/t/1265653
+44. [V2EX] 晒晒 我的 pro 图标
+    🔗 https://www.v2ex.com/t/1265652
+45. [V2EX] 以色列间谍软件公司 Candiru 利用 AI 工具，攻破了腾讯微信的安全漏，怎么看？
+    🔗 https://www.v2ex.com/t/1265651
+46. [V2EX] Sidrune AI 中转站：全球 100+企业客户，6.3 Astra 0.15 折（0.1x）｜企业/大户最高折扣 13.5%｜留言送 $3，抽$25
+    🔗 https://www.v2ex.com/t/1265650
+47. [V2EX] 又到周五了，大家这周末都准备干什么
+    🔗 https://www.v2ex.com/t/1265649
+48. [V2EX] typeless 有什么平替吗，额度不够用
+    🔗 https://www.v2ex.com/t/1265648
+49. [V2EX] 申请收录个人博客 blog.fantasticmao.cn
+    🔗 https://www.v2ex.com/t/1265647
+50. [V2EX] 圣何塞 NTT 双 ISP 原生 IP，伪家宽 落地用的。回国普通线路，不适合直连。
+    🔗 https://www.v2ex.com/t/1265646
+51. [V2EX] SEO 小白上线一个站，做完才发现 KD 挺高
+    🔗 https://www.v2ex.com/t/1265645
+52. [V2EX] 通勤路上最反感的事情？
+    🔗 https://www.v2ex.com/t/1265644
+53. [V2EX] 周末吃什么？
+    🔗 https://www.v2ex.com/t/1265643
+54. [V2EX] 早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?
+    🔗 https://www.v2ex.com/t/1265642
+55. [V2EX] [macOS / iOS] 写了一款纯本地 86 五笔查码与拆字训练工具「提笔不忘字」，用 SVG 骨架几何门禁给 8,105 个规范字做了多源拆字校验 [送 20 个年卡码]
+    🔗 https://www.v2ex.com/t/1265641
+56. [V2EX] 感觉国内用户的付费意愿挺好的，独立开发产品（馆长）第二月进度汇报
+    🔗 https://www.v2ex.com/t/1265639
+57. [V2EX] 5 天蹬了 140 亿 token
+    🔗 https://www.v2ex.com/t/1265638
+58. [V2EX] 我做了一款 iPhone 照片日记 App，叫 HoMoment 上线了
+    🔗 https://www.v2ex.com/t/1265637
+59. [V2EX] 分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧
+    🔗 https://www.v2ex.com/t/1265635
+60. [V2EX] 年底了，可以兑换话费了
+    🔗 https://www.v2ex.com/t/1265634
+61. [V2EX] https://yovey.me/ 申请重新收录
+    🔗 https://www.v2ex.com/t/1265633
+62. [V2EX] memefun 快速生成社交平台图片，造出有趣的梗
+    🔗 https://www.v2ex.com/t/1265632
+63. [V2EX] 年底的灵魂拷问：“小伙子，你是做什么的？”
+    🔗 https://www.v2ex.com/t/1265631
+64. [V2EX] 想知道各位是怎么处理鼻毛的
+    🔗 https://www.v2ex.com/t/1265630
+65. [V2EX] 不聊乐理，就聊感受：AI 写的歌，你听得出“人味”还是“机器味”？
+    🔗 https://www.v2ex.com/t/1265629
+66. [Lobste.rs] Enforcing causally-ordered message delivery on the sender’s side
+    🔗 https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/
+67. [Lobste.rs] Making a tiny FPGA + MCU SoM
+    🔗 https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html
+68. [GitHub] [GitHub Hot] openai/plugins (今日新增 ⭐1,248): No description
+    🔗 https://github.com/openai/plugins
+69. [GitHub] [GitHub Hot] sponsors/mattpocock (今日新增 ⭐1,347): No description
+    🔗 https://github.com/sponsors/mattpocock
+70. [GitHub] [GitHub Hot] shanraisshan/claude-code-best-practice (今日新增 ⭐1,265): No description
+    🔗 https://github.com/shanraisshan/claude-code-best-practice
+71. [GitHub] [GitHub Hot] google-gemini/gemini-skills (今日新增 ⭐265): No description
+    🔗 https://github.com/google-gemini/gemini-skills
+72. [GitHub] [GitHub Hot] sponsors/danieldaeschle (今日新增 ⭐670): No description
+    🔗 https://github.com/sponsors/danieldaeschle
+73. [GitHub] [GitHub Hot] sponsors/gofiber (今日新增 ⭐385): No description
+    🔗 https://github.com/sponsors/gofiber
+74. [GitHub] [GitHub Hot] commaai/openpilot (今日新增 ⭐218): No description
+    🔗 https://github.com/commaai/openpilot
+75. [GitHub] [GitHub Hot] aquasecurity/trivy (今日新增 ⭐369): No description
+    🔗 https://github.com/aquasecurity/trivy
+76. [GitHub] [GitHub Hot] Zaneris/passenger (今日新增 ⭐386): No description
+    🔗 https://github.com/Zaneris/passenger
+77. [GitHub] [GitHub Hot] BitterSecurity/Decepticon (今日新增 ⭐1,419): No description
+    🔗 https://github.com/BitterSecurity/Decepticon
+78. [GitHub] [GitHub Hot] sponsors/obra (今日新增 ⭐571): No description
+    🔗 https://github.com/sponsors/obra
 =================================================================
