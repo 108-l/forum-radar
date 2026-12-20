@@ -1,171 +1,130 @@
 =================================================================
-📡 【全域六维极客情报 快报】(2026-12-20 13:24:41)
-📊 本批次共捕获 77 篇新帖 (NodeSeek: 20篇, V2EX: 39篇, LowEndTalk(EN): 6篇, Habr(RU): 4篇, Lobste.rs: 1篇, GitHub: 7篇)
+📡 【全域六维极客情报 快报】(2026-12-20 17:54:31)
+📊 本批次共捕获 61 篇新帖 (NodeSeek: 20篇, V2EX: 26篇, LowEndTalk(EN): 6篇, Habr(RU): 4篇, Lobste.rs: 5篇)
 -----------------------------------------------------------------
-🧠 【核心动向速览】：🌐 英文全球特价主机与海外算力一手行情；🇷🇺 俄区底层流量混淆、Telegram逆向与安全对抗；🦞 全球邀请制底层系统架构与极客讨论；🐙 今日全球最火 GitHub 暴涨开源黑科技；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
+🧠 【核心动向速览】：🌐 英文全球特价主机与海外算力一手行情；🇷🇺 俄区底层流量混淆、Telegram逆向与安全对抗；🦞 全球邀请制底层系统架构与极客讨论；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
 -----------------------------------------------------------------
 📋 【最新抓取清单】：
-01. [NodeSeek] raksmart的小动作太多了
-    🔗 https://www.nodeseek.com/post-1143582-1
-02. [NodeSeek] 我的日常2
-    🔗 https://www.nodeseek.com/post-1143581-1
-03. [NodeSeek] 溢价收 rfc HK jinx BF 4.49刀
-    🔗 https://www.nodeseek.com/post-1143580-1
-04. [NodeSeek] muse邀请码
-    🔗 https://www.nodeseek.com/post-1143579-1
-05. [NodeSeek] 我的日常1
-    🔗 https://www.nodeseek.com/post-1143578-1
-06. [NodeSeek] AWS是否有和甲骨文一样的免费使用套餐啊？
-    🔗 https://www.nodeseek.com/post-1143577-1
-07. [NodeSeek] 出美国Boston大学教育邮箱需要其他学校可以私聊了解
-    🔗 https://www.nodeseek.com/post-1143576-1
-08. [NodeSeek] 享受折腾的过程
-    🔗 https://www.nodeseek.com/post-1143575-1
-09. [NodeSeek] [晚高峰tq]hhost+vmiss 上游同为zont，谁更胜一筹
-    🔗 https://www.nodeseek.com/post-1143573-1
-10. [NodeSeek] 今晚熬夜能蹲到lowendrack吗
-    🔗 https://www.nodeseek.com/post-1143572-1
-11. [NodeSeek] [换]DediRock 5.8/y +50换zouter jp 167
-    🔗 https://www.nodeseek.com/post-1143571-1
-12. [NodeSeek] HHOST 年付39刀的 美西三路精品鸡 一个月多少流量？
-    🔗 https://www.nodeseek.com/post-1143570-1
-13. [NodeSeek] (卖家委托)剩余价值 6.5 折出 PQS JP 618 日本机器
-    🔗 https://www.nodeseek.com/post-1143569-1
-14. [NodeSeek] 冷备份丢百度网盘，靠谱吗
-    🔗 https://www.nodeseek.com/post-1143568-1
-15. [NodeSeek] 申请GV要+1号码，有+1号码我还申请它
-    🔗 https://www.nodeseek.com/post-1143567-1
-16. [NodeSeek] 出一台yin-net台湾VPS5折款月付20U，原价40U，配置8H8G,
-    🔗 https://www.nodeseek.com/post-1143566-1
-17. [NodeSeek] 溢价300 收DMIT LAX.AS3.EB.Pocket
-    🔗 https://www.nodeseek.com/post-1143565-1
-18. [NodeSeek] 【TQ】HHost 最新 TQ，电信已过白
-    🔗 https://www.nodeseek.com/post-1143564-1
-19. [NodeSeek] 【求租】求租一个馒头刷流机
-    🔗 https://www.nodeseek.com/post-1143563-1
-20. [NodeSeek] 大妈出过sg的机么？
-    🔗 https://www.nodeseek.com/post-1143562-1
-21. [V2EX] 为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」
-    🔗 https://www.v2ex.com/t/1266100
-22. [V2EX] 最近用着觉得还不错，顺手分享给有需要的 V 友
-    🔗 https://www.v2ex.com/t/1266098
-23. [V2EX] 大家注意下，GPT 重置后，大面积出现降智
-    🔗 https://www.v2ex.com/t/1266097
-24. [V2EX] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」
-    🔗 https://www.v2ex.com/t/1266096
-25. [V2EX] 12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战
-    🔗 https://www.v2ex.com/t/1266095
-26. [V2EX] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏
-    🔗 https://www.v2ex.com/t/1266094
-27. [V2EX] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了
-    🔗 https://www.v2ex.com/t/1266093
-28. [V2EX] 开源了一个「律师的 IDE」：让 Claude Code 通过本机 MCP 给 Word 提可审阅的修订
-    🔗 https://www.v2ex.com/t/1266092
-29. [V2EX] 2026 年，有多少国产安卓机支持 airDrop？
-    🔗 https://www.v2ex.com/t/1266088
-30. [V2EX] 受够 utools 的 electron 了，搞了有个 rust + gpui 的启动器，也复刻了几个扩展
-    🔗 https://www.v2ex.com/t/1266087
-31. [V2EX] 招聘：
-AI BD Director
-硬件拓展总监（深圳）
-高级服务端（Go）
-做市系统后端（Go），头部互联网大厂也可
-高级安全
-链上数据开发
-EVM 交易路由
-C++低延迟交易系统
-C++交易系统专家
-    🔗 https://www.v2ex.com/t/1266086
-32. [V2EX] 做了个纯网页文字武侠聊天室「天涯客栈」：Go+React，刚上线半即时肉鸽 MUD 副本，老板键一键切 CLI 并冻结战斗
-    🔗 https://www.v2ex.com/t/1266085
-33. [V2EX] 关于上海精品网的疑问
-    🔗 https://www.v2ex.com/t/1266084
-34. [V2EX] 把 ccrouter 的配置文件扒出来了，做了一个 lib
-    🔗 https://www.v2ex.com/t/1266083
-35. [V2EX] 做了个打开浏览器就能 2～4 人实时联机环西湖飙车的 3D 卡通赛车游戏：西湖飞车
-    🔗 https://www.v2ex.com/t/1266082
-36. [V2EX] GPT Pro 哪里买？Pockyt 没有货，是不是只能从苹果官网买礼品卡
-    🔗 https://www.v2ex.com/t/1266081
-37. [V2EX] 分享一个我做的 macOS 截图工具「墨截」：选区内直接标注，还能实时盯住窗口局部
-    🔗 https://www.v2ex.com/t/1266080
-38. [V2EX] [开源] 基于 Cloudflare Workers + D1 + Gemini Decision 的 RSS 智能过滤器
-    🔗 https://www.v2ex.com/t/1266079
-39. [V2EX] 做了一个本地模型加载层：GGUF / SafeTensors / .cogarith 统一接口，私有格式解析器留在注入侧
-    🔗 https://www.v2ex.com/t/1266076
-40. [V2EX] 做 FDE 精力消耗过大太疲劳怎么缓解？
-    🔗 https://www.v2ex.com/t/1266075
-41. [V2EX] 用 Rust 写了个 PostgreSQL 高可用：内置 Raft 不用 etcd，内置代理不用 HAProxy
-    🔗 https://www.v2ex.com/t/1266073
-42. [V2EX] Antigravity 5 小时额度的刷新时间为 17h
-    🔗 https://www.v2ex.com/t/1266072
-43. [V2EX] ChatGPT 合并 chat 和 work 之后，额度和接连出现低级错误
-    🔗 https://www.v2ex.com/t/1266071
-44. [V2EX] Codex 重置之后，GPT-6.3 Astra 被降智了...
-    🔗 https://www.v2ex.com/t/1266069
-45. [V2EX] 我和 Claude 一起做了个中文语音输入
-    🔗 https://www.v2ex.com/t/1266068
-46. [V2EX] 做了个 X (Twitter) 数据 API，10 刀 12 万条推文，按量付费不过期，兼容 twitterapi.io
-    🔗 https://www.v2ex.com/t/1266067
-47. [V2EX] 一个 468 KB 零依赖的像素画与 2D 游戏素材引擎，用 Anthropic Rattle 编写，比 Python 快 114 倍
-    🔗 https://www.v2ex.com/t/1266066
-48. [V2EX] 在泰国搞了个 Mac mini 托管的业务，聊聊这个怎么样
-    🔗 https://www.v2ex.com/t/1266065
-49. [V2EX] 因为 Twitter 被封，我直接做了一个比 Mastodon 更加去中心化的社交网络
-    🔗 https://www.v2ex.com/t/1266063
-50. [V2EX] 做了个多模型 AI 工作台 + API 中转，一个 Key 接 150+ 模型，求拍砖
-    🔗 https://www.v2ex.com/t/1266062
-51. [V2EX] Dot 和它的 6 个跟班蠢的跟 5.x 没区别，还有 skydive，虚假的 AGI
-    🔗 https://www.v2ex.com/t/1266061
-52. [V2EX] Skydive 不占用套餐额度？
-    🔗 https://www.v2ex.com/t/1266060
-53. [V2EX] 招行万事达借记卡小羊毛
-    🔗 https://www.v2ex.com/t/1266059
-54. [V2EX] 独立开发了一个在线 AI 人声/伴奏分离工具（Demucs v4 + 双轨波形实时混音），免登录可直接试
-    🔗 https://www.v2ex.com/t/1266058
-55. [V2EX] Pilotlight：一个自托管自动化平台，支持手机 + HTTP / 定时脚本
-    🔗 https://www.v2ex.com/t/1266057
-56. [V2EX] [瀚盾] API 聚合服务商。可开票、可签合同、可对公
-    🔗 https://www.v2ex.com/t/1266056
-57. [V2EX] mac 防休眠工具，离开电脑，ai 不停
-    🔗 https://www.v2ex.com/t/1266053
-58. [V2EX] Gemini reset 了，感觉额度又暗砍了。
-    🔗 https://www.v2ex.com/t/1266052
-59. [V2EX] 招商业务换私人号码一直骚扰
-    🔗 https://www.v2ex.com/t/1266051
-60. [LowEndTalk(EN)] Neutralizing the security risk of QEMU Guest Agent without removing it
-    🔗 https://lowendtalk.com/discussion/220023/neutralizing-the-security-risk-of-qemu-guest-agent-without-removing-it
-61. [LowEndTalk(EN)] PM-Long-Term 10G SSD Seedbox (0.5TB+bonus), Paid to 15 Nov 2029, $75 (renews at $3.35/mo or 36.48/y)
-    🔗 https://lowendtalk.com/discussion/225252/pm-long-term-10g-ssd-seedbox-0-5tb-bonus-paid-to-15-nov-2029-75-renews-at-3-35-mo-or-36-48-y
-62. [LowEndTalk(EN)] Anyone here tried training a small AI model on a cheap VPS?
-    🔗 https://lowendtalk.com/discussion/225251/anyone-here-tried-training-a-small-ai-model-on-a-cheap-vps
-63. [LowEndTalk(EN)] Asia VPS (SG/JP/HK) - 4 vCPU, 8GB RAM, 5TB BW | Budget: $5-$8/mo
-    🔗 https://lowendtalk.com/discussion/225250/asia-vps-sg-jp-hk-4-vcpu-8gb-ram-5tb-bw-budget-5-8-mo
-64. [LowEndTalk(EN)] Looking for a Discounted CPGuard Yearly License
-    🔗 https://lowendtalk.com/discussion/225248/looking-for-a-discounted-cpguard-yearly-license
-65. [LowEndTalk(EN)] [WTB] Turkey VPS, <$15/yr recurring, for Netflix TR
-    🔗 https://lowendtalk.com/discussion/225245/wtb-turkey-vps
-66. [Habr(RU)] Полицейский в США более тысячи раз использовал систему камер Flock для слежки за своей женой
-    🔗 https://habr.com/ru/articles/1122614/
-67. [Habr(RU)] Персональные данные и ВКонтакте: Хотите потерять?
-    🔗 https://habr.com/ru/articles/1122606/
-68. [Habr(RU)] Один бинарник, два ответа. Изобретаем бинарный формат
-    🔗 https://habr.com/ru/articles/1122604/
-69. [Habr(RU)] Как Т‑Банк и MAX учат пользователей отключать защиту (и при чём тут Сбер)
-    🔗 https://habr.com/ru/articles/1122538/
-70. [Lobste.rs] Pwning the Wii: Contentbomb
-    🔗 https://layle.me/posts/contentbomb/
-71. [GitHub] [GitHub Hot] ag-ui-protocol/ag-ui (今日新增 ⭐94): No description
-    🔗 https://github.com/ag-ui-protocol/ag-ui
-72. [GitHub] [GitHub Hot] sponsors/1jehuang (今日新增 ⭐180): No description
-    🔗 https://github.com/sponsors/1jehuang
-73. [GitHub] [GitHub Hot] google-research/harness2 (今日新增 ⭐357): No description
-    🔗 https://github.com/google-research/harness2
-74. [GitHub] [GitHub Hot] SnailSploit/Claude-Red (今日新增 ⭐191): No description
-    🔗 https://github.com/SnailSploit/Claude-Red
-75. [GitHub] [GitHub Hot] openhackai/OpenHack (今日新增 ⭐512): No description
-    🔗 https://github.com/openhackai/OpenHack
-76. [GitHub] [GitHub Hot] ZigZagBoi1/V14.00-v14.23-Research (今日新增 ⭐42): No description
-    🔗 https://github.com/ZigZagBoi1/V14.00-v14.23-Research
-77. [GitHub] [GitHub Hot] sponsors/debpalash (今日新增 ⭐656): No description
-    🔗 https://github.com/sponsors/debpalash
+01. [NodeSeek] 出学生认证号 已过反重力
+    🔗 https://www.nodeseek.com/post-1144039-1
+02. [NodeSeek] dmit大妈最近怎么样了。要跑路了吗
+    🔗 https://www.nodeseek.com/post-1144038-1
+03. [NodeSeek] Sheerid学生优惠认证依旧拿下【4】账号
+    🔗 https://www.nodeseek.com/post-1144037-1
+04. [NodeSeek] 招行万事达套GOOGLEPAY订阅GPTPLUS时拒付
+    🔗 https://www.nodeseek.com/post-1144036-1
+05. [NodeSeek] 新版搜狗输入法这个候选拼音怎么取消啊！！！
+    🔗 https://www.nodeseek.com/post-1144035-1
+06. [NodeSeek] 想问一下，一般是怎么拼流量的？
+    🔗 https://www.nodeseek.com/post-1144034-1
+07. [NodeSeek] 甲骨文的ARM 速率最高是多少？有2000Mbps吗
+    🔗 https://www.nodeseek.com/post-1144033-1
+08. [NodeSeek] 智友社回馈NS社区新老客户，抽送第 10 波 10 个智友社的Grok Plus 稳定特殊渠道月卡独享成品号1
+    🔗 https://www.nodeseek.com/post-1144032-1
+09. [NodeSeek] Muse 掉登录后要真人验证
+    🔗 https://www.nodeseek.com/post-1144031-1
+10. [NodeSeek] 想收一个bero 49o 十周年的还有人出吗，450左右收
+    🔗 https://www.nodeseek.com/post-1144030-1
+11. [NodeSeek] 【出】acck LAX-PRO-ONE 17r/月
+    🔗 https://www.nodeseek.com/post-1144029-1
+12. [NodeSeek] Ai2You智友社-让更多的人用上更好的Ai！
+    🔗 https://www.nodeseek.com/post-1144027-1
+13. [NodeSeek] 【人找车】港区icloud位置
+    🔗 https://www.nodeseek.com/post-1144026-1
+14. [NodeSeek] x上面怎么都在说路由到5.6luna
+    🔗 https://www.nodeseek.com/post-1144025-1
+15. [NodeSeek] 还有没有白嫖 Gemini Pro的方法了
+    🔗 https://www.nodeseek.com/post-1144024-1
+16. [NodeSeek] 我想问下 我把gpt退订了 听说6.3又好用了？
+    🔗 https://www.nodeseek.com/post-1144022-1
+17. [NodeSeek] 莫名其妙 突然ChatGPT可以控制我浏览器了
+    🔗 https://www.nodeseek.com/post-1144021-1
+18. [NodeSeek] 最近Neon蠢得我头疼
+    🔗 https://www.nodeseek.com/post-1144020-1
+19. [NodeSeek] 有没有办完护照只开卡的，从来没出国用过
+    🔗 https://www.nodeseek.com/post-1144018-1
+20. [NodeSeek] 谷歌反重力跑付讨论
+    🔗 https://www.nodeseek.com/post-1144017-1
+21. [V2EX] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1
+    🔗 https://www.v2ex.com/t/1266131
+22. [V2EX] cohere 是新的 sota ASR 模型
+    🔗 https://www.v2ex.com/t/1266130
+23. [V2EX] 做了一个基于减色颜料混合的调色刀配色小游戏：Paint Matching Game
+    🔗 https://www.v2ex.com/t/1266129
+24. [V2EX] Greentty —— 为多 Agent 打造的轻快、高颜值 herdr-core 客户端
+    🔗 https://www.v2ex.com/t/1266128
+25. [V2EX] 做了一个剪辑视频的网站
+    🔗 https://www.v2ex.com/t/1266127
+26. [V2EX] 做了个开源工具「屏脉」：把闲置安卓手机变成电脑性能监控副屏，支持 Wi-Fi / 蓝牙 / USB
+    🔗 https://www.v2ex.com/t/1266126
+27. [V2EX] 两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1
+    🔗 https://www.v2ex.com/t/1266124
+28. [V2EX] Claude 7 天免费 pro
+    🔗 https://www.v2ex.com/t/1266123
+29. [V2EX] 便宜稳定的生图站点 GPT-Image-2 2.5 2.6 和 nano banana 生图全系列,最低 $0.004/张，留邮箱送 500 张 image-2.6
+    🔗 https://www.v2ex.com/t/1266122
+30. [V2EX] 打开微信，我有了一个随身 AI 工作台
+    🔗 https://www.v2ex.com/t/1266121
+31. [V2EX] 2026 ChatGPT 充值成本核算与方案选型：Plus/Pro 区别、企业报销及免密 ChatGPT 代充 参考
+    🔗 https://www.v2ex.com/t/1266120
+32. [V2EX] 用 Rust 做了个能断网查 APK 调用链的网页，顺手在浏览器里跑了原来的 Go 版
+    🔗 https://www.v2ex.com/t/1266119
+33. [V2EX] 10 元 GPT | 全系 GPT/Claude/Gemini/Muse 成品&官充 🛒 memai.vip
+    🔗 https://www.v2ex.com/t/1266118
+34. [V2EX] [出海收款] PayHarbor Pro Kit v1.1 更新：面向 Lemon Squeezy 迁往 Creem 的订阅状态机、License 边缘代理与老 Key 导入（Cloudflare Workers + D1）
+    🔗 https://www.v2ex.com/t/1266117
+35. [V2EX] 一期种植牙失败了，又要重新遭罪。
+    🔗 https://www.v2ex.com/t/1266116
+36. [V2EX] 电脑受限装不了软件？推荐个工具，把 exe/msi 安装包直接解成绿色程序
+    🔗 https://www.v2ex.com/t/1266115
+37. [V2EX] 小木屋导航 每日精选 · 2026-12-20
+    🔗 https://www.v2ex.com/t/1266114
+38. [V2EX] 聊点实在的，大家现在用 AI 实际变现（哪怕赚点零花钱）的野路子有哪些？
+    🔗 https://www.v2ex.com/t/1266112
+39. [V2EX] 让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？
+    🔗 https://www.v2ex.com/t/1266111
+40. [V2EX] 重度 Claude Code 用户自用：代理挂了，自动切断 Claude 联网
+    🔗 https://www.v2ex.com/t/1266110
+41. [V2EX] vibe coding 了一本关于茄子的书《茄子的一千种做法》
+    🔗 https://www.v2ex.com/t/1266109
+42. [V2EX] 开发了一个本地文件全文检索工具，请各位大佬给提提意见
+    🔗 https://www.v2ex.com/t/1266108
+43. [V2EX] 今天对比了一下 gpt-6.3-astra 和 gemini 4 neon
+    🔗 https://www.v2ex.com/t/1266105
+44. [V2EX] [推广] 自建了一套直连虚拟卡池的 AI 订阅自助站，送 V 友 5 张 GPT 全系 10 元券 + 招 1 名 3 级代理
+    🔗 https://www.v2ex.com/t/1266104
+45. [V2EX] 接外包的前端朋友，客户提改版意见时你最烦的是哪一步？
+    🔗 https://www.v2ex.com/t/1266103
+46. [V2EX] 做了一个可以在浏览器里摇卦的 Chrome 插件，三枚铜钱，六次投掷，AI 解卦
+    🔗 https://www.v2ex.com/t/1266101
+47. [LowEndTalk(EN)] LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER
+    🔗 https://lowendtalk.com/discussion/225255/liveterminal-ai-12-months-free-trial-2vcpu-4gb-new-year-offer
+48. [LowEndTalk(EN)] Prohosting24 raises its prices again
+    🔗 https://lowendtalk.com/discussion/225254/prohosting24-raises-its-prices-again
+49. [LowEndTalk(EN)] CraneMail Black Friday - Lifetime Deals (Now With More Domains) & Reseller Plan Discounts
+    🔗 https://lowendtalk.com/discussion/212274/cranemail-black-friday-lifetime-deals-now-with-more-domains-reseller-plan-discounts
+50. [LowEndTalk(EN)] Is this a farce?  About High-Risk Big Chicken
+    🔗 https://lowendtalk.com/discussion/225260/is-this-a-farce-about-high-risk-big-chicken
+51. [LowEndTalk(EN)] email, forwarding aliases or many accounts?
+    🔗 https://lowendtalk.com/discussion/225257/email-forwarding-aliases-or-many-accounts
+52. [LowEndTalk(EN)] WTB] BERO HOST Anniversary L – EPYC Turin 20GB / 200GB NVMe
+    🔗 https://lowendtalk.com/discussion/225253/wtb-bero-host-anniversary-l-epyc-turin-20gb-200gb-nvme
+53. [Habr(RU)] Сбербанк не контролирует деньги клиентов
+    🔗 https://habr.com/ru/articles/1122710/
+54. [Habr(RU)] Формальная верификация ПО стала почти автоматической
+    🔗 https://habr.com/ru/companies/globalsign/articles/1122704/
+55. [Habr(RU)] Осёл с ключом: как я доставал свой PPPoE-пароль из GPON-роутера и отлаживал чужой логин вслепую
+    🔗 https://habr.com/ru/articles/1122702/
+56. [Habr(RU)] Kovax MCP: как я встроил браузерный движок Servo в MCP‑сервер для ИИ‑агентов
+    🔗 https://habr.com/ru/articles/1122654/
+57. [Lobste.rs] The idea was so cool, I just had to try it
+    🔗 https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/
+58. [Lobste.rs] Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19
+    🔗 https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593
+59. [Lobste.rs] Built it, own it
+    🔗 https://carette.xyz/posts/one_project_all_responsible/
+60. [Lobste.rs] You can tell
+    🔗 https://asciipr0n.com/bonnie/art.html
+61. [Lobste.rs] Oxygen Labs Project Experimenting With New KDE Styling Concepts
+    🔗 https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling
 =================================================================
