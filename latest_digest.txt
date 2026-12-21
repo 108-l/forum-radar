@@ -1,78 +1,94 @@
 =================================================================
-📡 【全域六维极客情报 快报】(2026-12-20 21:21:42)
-📊 本批次共捕获 35 篇新帖 (NodeSeek: 20篇, V2EX: 4篇, LowEndTalk(EN): 6篇, Habr(RU): 3篇, Lobste.rs: 2篇)
+📡 【全域六维极客情报 快报】(2026-12-21 00:39:01)
+📊 本批次共捕获 43 篇新帖 (NodeSeek: 20篇, V2EX: 7篇, LowEndTalk(EN): 1篇, Lobste.rs: 1篇, GitHub: 14篇)
 -----------------------------------------------------------------
-🧠 【核心动向速览】：🌐 英文全球特价主机与海外算力一手行情；🇷🇺 俄区底层流量混淆、Telegram逆向与安全对抗；🦞 全球邀请制底层系统架构与极客讨论；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
+🧠 【核心动向速览】：🌐 英文全球特价主机与海外算力一手行情；🦞 全球邀请制底层系统架构与极客讨论；🐙 今日全球最火 GitHub 暴涨开源黑科技；🤖 AI商业车位招募与大模型落地风向；💻 国内云服务线路波动与二手转让
 -----------------------------------------------------------------
 📋 【最新抓取清单】：
-01. [NodeSeek] 有用 Sub2 反代 Plus / Team 日抛的佬吗？你们速度咋样？
-    🔗 https://www.nodeseek.com/post-1144105-1
-02. [NodeSeek] 气的牙痒 ChatGPT 牺牲睡觉的时间
-    🔗 https://www.nodeseek.com/post-1144104-1
-03. [NodeSeek] 很多人"感觉"Codex额度变少，
-    🔗 https://www.nodeseek.com/post-1144103-1
-04. [NodeSeek] 这样是不是能减少A/封号
-    🔗 https://www.nodeseek.com/post-1144102-1
-05. [NodeSeek] 什么ChatGPT 神经错乱一样 翻来覆去的
-    🔗 https://www.nodeseek.com/post-1144101-1
-06. [NodeSeek] 我发现只要骂ChatGPT 他就装死了 或者真是沙比了
-    🔗 https://www.nodeseek.com/post-1144100-1
-07. [NodeSeek] 需要购买，有没有便宜
-    🔗 https://www.nodeseek.com/post-1144099-1
-08. [NodeSeek] 【收】深夜随缘在线收台美西落地机，预算100R月付
-    🔗 https://www.nodeseek.com/post-1144098-1
-09. [NodeSeek] 求PT盒子推荐
-    🔗 https://www.nodeseek.com/post-1144097-1
-10. [NodeSeek] [NQ] ppflight global s1
-    🔗 https://www.nodeseek.com/post-1144096-1
-11. [NodeSeek] Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用
-    🔗 https://www.nodeseek.com/post-1144095-1
-12. [NodeSeek] 感觉gpt额度缩水了
-    🔗 https://www.nodeseek.com/post-1144093-1
-13. [NodeSeek] 最近有点需求，觉得opencode go一个人又花不完，能合租吗？
-    🔗 https://www.nodeseek.com/post-1144092-1
-14. [NodeSeek] 有没有手套推荐
-    🔗 https://www.nodeseek.com/post-1144091-1
-15. [NodeSeek] 实测gpt降智了
-    🔗 https://www.nodeseek.com/post-1144089-1
-16. [NodeSeek] [测评] Google Flow 创作台实测：Veo 3.1 原生4K音画同轨 + Nano Banana 3 14图锁脸横向对比 Muse 2 与可灵即梦
-    🔗 https://www.nodeseek.com/post-1144088-1
-17. [NodeSeek] [NQ] 干杯云 AT&T商业宽带PRO · 网关升级版 · CORONA-5 轻量版 ip质量复测
-    🔗 https://www.nodeseek.com/post-1144087-1
-18. [NodeSeek] [拼车] 自用美区正价 Google AI Ultra 拆出闲置 Flow 满额视频/生图池 (29/月起 · Veo 3.1音画直出4K + Nano Banana 3) 免号配独立浏览器即用
-    🔗 https://www.nodeseek.com/post-1144086-1
-19. [NodeSeek] lead bank的u卡谁能搞到
-    🔗 https://www.nodeseek.com/post-1144085-1
-20. [NodeSeek] IP质量检测汇总网址
-    🔗 https://www.nodeseek.com/post-1144083-1
-21. [V2EX] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）
-    🔗 https://www.v2ex.com/t/1266135
-22. [V2EX] [产品自荐] XClaude 圣诞特价：Claude Code 独享 VPS 套餐 ¥238/月起，12 月 26 日截止
-    🔗 https://www.v2ex.com/t/1266134
-23. [V2EX] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？
-    🔗 https://www.v2ex.com/t/1266133
-24. [V2EX] 自荐一款桌面截图工具 ShotMint
-    🔗 https://www.v2ex.com/t/1266132
-25. [LowEndTalk(EN)] Looking for the cheapest Hong Kong VPS
-    🔗 https://lowendtalk.com/discussion/225265/looking-for-the-cheapest-hong-kong-vps
-26. [LowEndTalk(EN)] VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]
-    🔗 https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty
-27. [LowEndTalk(EN)] [WTB] OVH dedicated server transfers – 3x SYS-STOR-LE-1 + 1x SYS-LE-2 or similar NVMe server (EU acc
-    🔗 https://lowendtalk.com/discussion/225272/wtb-ovh-dedicated-server-transfers-3x-sys-stor-le-1-1x-sys-le-2-or-similar-nvme-server-eu-acc
-28. [LowEndTalk(EN)] Won something in the ServerHost giveaway!
-    🔗 https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway
-29. [LowEndTalk(EN)] prepaid.eu | Game servers from €3/mo (~$3.21) | Minecraft, Terraria, CS2 | 20% top-up bonus
-    🔗 https://lowendtalk.com/discussion/225266/prepaid-eu-game-servers-from-3-mo-3-21-minecraft-terraria-cs2-20-top-up-bonus
-30. [LowEndTalk(EN)] Looking for a big storage vps with unlimited bandwidth
-    🔗 https://lowendtalk.com/discussion/225263/looking-for-a-big-storage-vps-with-unlimited-bandwidth
-31. [Habr(RU)] 8.8.8.8 из России: NXDOMAIN на YouTube и WhatsApp приходит от MSK-IX
-    🔗 https://habr.com/ru/articles/1122314/
-32. [Habr(RU)] Пока 24 инсайдера бегут из Big Tech — я строю локальную альтернативу
-    🔗 https://habr.com/ru/articles/1122746/
-33. [Habr(RU)] Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5
-    🔗 https://habr.com/ru/articles/1122736/
-34. [Lobste.rs] A 17 year old macOS bug
-    🔗 https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
-35. [Lobste.rs] We have protobuf at home
-    🔗 https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/
+01. [NodeSeek] 天气太冷了，来点热饮推荐
+    🔗 https://www.nodeseek.com/post-1144190-1
+02. [NodeSeek] 电脑上gpt登录要手机号验证怎么办
+    🔗 https://www.nodeseek.com/post-1144189-1
+03. [NodeSeek] muse 强力版竟然支付成功了，之前一直无法支付的
+    🔗 https://www.nodeseek.com/post-1144188-1
+04. [NodeSeek] 为啥南方没有暖气,是不配吗
+    🔗 https://www.nodeseek.com/post-1144187-1
+05. [NodeSeek] google绑了卡怎么在gpt上还是充不了
+    🔗 https://www.nodeseek.com/post-1144186-1
+06. [NodeSeek] 什么鸡能刷mt不被识别为盒子？想刷到保号还差点
+    🔗 https://www.nodeseek.com/post-1144185-1
+07. [NodeSeek] 🔥🔥🔥支付宝大羊毛来了，赶紧薅，这几天大羊毛。🔥🔥🔥
+    🔗 https://www.nodeseek.com/post-1144184-1
+08. [NodeSeek] Opencode Go 额度用在什么模型好
+    🔗 https://www.nodeseek.com/post-1144183-1
+09. [NodeSeek] DDPS 4335日元/年的CDN77与DMIT JP T1相比如何？
+    🔗 https://www.nodeseek.com/post-1144182-1
+10. [NodeSeek] claude不接受新用户注册了吗？
+    🔗 https://www.nodeseek.com/post-1144181-1
+11. [NodeSeek] 【+200收】LOWENDRACK ATT
+    🔗 https://www.nodeseek.com/post-1144180-1
+12. [NodeSeek] [出]135总价出 V6VPS HK独立V4 $4.79月付
+    🔗 https://www.nodeseek.com/post-1144179-1
+13. [NodeSeek] Aws 是不是注册第二个就没有免费额度了
+    🔗 https://www.nodeseek.com/post-1144178-1
+14. [NodeSeek] claude封号后需要换IP吗
+    🔗 https://www.nodeseek.com/post-1144177-1
+15. [NodeSeek] google现在学生认证还能过吗
+    🔗 https://www.nodeseek.com/post-1144176-1
+16. [NodeSeek] 买大流量机器的都是做什么业务的
+    🔗 https://www.nodeseek.com/post-1144175-1
+17. [NodeSeek] 为社么有人觉得几十块能收来lowendrack?
+    🔗 https://www.nodeseek.com/post-1144174-1
+18. [NodeSeek] LowEndRack刚才7点25放货了，听说老板上防bot了，各位大佬的脚本还有自动抢到的吗
+    🔗 https://www.nodeseek.com/post-1144173-1
+19. [NodeSeek] +260收lowendrack
+    🔗 https://www.nodeseek.com/post-1144172-1
+20. [NodeSeek] 今年买过最值的一台鸡，你们是哪台
+    🔗 https://www.nodeseek.com/post-1144171-1
+21. [V2EX] 备案审核了 3 周，3 周里迭代了 300+个版本，我的小游戏《魔珠 2》终于上线啦
+    🔗 https://www.v2ex.com/t/1266142
+22. [V2EX] 做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了
+    🔗 https://www.v2ex.com/t/1266141
+23. [V2EX] 多口充电头推荐 (插拔不断流)
+    🔗 https://www.v2ex.com/t/1266140
+24. [V2EX] 被几张虚拟卡轮流坑过之后，和朋友做了 Pink Card，一张专门付 AI 订阅的卡
+    🔗 https://www.v2ex.com/t/1266139
+25. [V2EX] 使用 rust 开发的极致压缩解压软件（HyperZip）
+    🔗 https://www.v2ex.com/t/1266138
+26. [V2EX] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用
+    🔗 https://www.v2ex.com/t/1266137
+27. [V2EX] 打算从 Claude Code 主力换回 Antigravity CLI 了
+    🔗 https://www.v2ex.com/t/1266136
+28. [LowEndTalk(EN)] digirdp review: 2 years, 2(5) tickets, 50% idle, 50% offline
+    🔗 https://lowendtalk.com/discussion/225274/digirdp-review-2-years-2-5-tickets-50-idle-50-offline
+29. [Lobste.rs] How I made a custom game engine and released my first indie game
+    🔗 https://www.youtube.com/watch?v=vgLJN18-FWI
+30. [GitHub] [GitHub Hot] google/GNM (今日新增 ⭐1,240): No description
+    🔗 https://github.com/google/GNM
+31. [GitHub] [GitHub Hot] sponsors/HiveForensics-AI (今日新增 ⭐327): No description
+    🔗 https://github.com/sponsors/HiveForensics-AI
+32. [GitHub] [GitHub Hot] sponsors/Leonxlnx (今日新增 ⭐1,369): No description
+    🔗 https://github.com/sponsors/Leonxlnx
+33. [GitHub] [GitHub Hot] ag-ui-protocol/ag-ui (今日新增 ⭐57): No description
+    🔗 https://github.com/ag-ui-protocol/ag-ui
+34. [GitHub] [GitHub Hot] sponsors/1jehuang (今日新增 ⭐180): No description
+    🔗 https://github.com/sponsors/1jehuang
+35. [GitHub] [GitHub Hot] antirez/ds4 (今日新增 ⭐202): No description
+    🔗 https://github.com/antirez/ds4
+36. [GitHub] [GitHub Hot] sponsors/sickn33 (今日新增 ⭐613): No description
+    🔗 https://github.com/sponsors/sickn33
+37. [GitHub] [GitHub Hot] google-research/harness2 (今日新增 ⭐352): No description
+    🔗 https://github.com/google-research/harness2
+38. [GitHub] [GitHub Hot] SnailSploit/Claude-Red (今日新增 ⭐188): No description
+    🔗 https://github.com/SnailSploit/Claude-Red
+39. [GitHub] [GitHub Hot] sponsors/fastrepl (今日新增 ⭐533): No description
+    🔗 https://github.com/sponsors/fastrepl
+40. [GitHub] [GitHub Hot] immich-app/immich (今日新增 ⭐682): No description
+    🔗 https://github.com/immich-app/immich
+41. [GitHub] [GitHub Hot] openhackai/OpenHack (今日新增 ⭐511): No description
+    🔗 https://github.com/openhackai/OpenHack
+42. [GitHub] [GitHub Hot] ZigZagBoi1/V14.00-v14.23-Research (今日新增 ⭐42): No description
+    🔗 https://github.com/ZigZagBoi1/V14.00-v14.23-Research
+43. [GitHub] [GitHub Hot] sponsors/debpalash (今日新增 ⭐659): No description
+    🔗 https://github.com/sponsors/debpalash
 =================================================================
